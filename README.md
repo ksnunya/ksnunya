@@ -1,6 +1,6 @@
 # Hi, I'm Kela! 👋
 
-**Health Information Management student | Healthcare professional | Application builder**
+**Health Information Management student | Healthcare professional | Tax Preparer | Application builder**
 
 I develop practical applications that make everyday tasks easier, with a particular interest in healthcare, education, accessibility and privacy.
 
